@@ -4,7 +4,7 @@ An interactive Excel dashboard built on the USAID Supply Chain Shipment Pricing 
 
 ![Dashboard screenshot](dashboard-screenshot.png)
 
-**File:** `Excel Dashboard.xlsx` (added once the final version is saved)
+**File:** [`Excel_Dashboard.xlsx`](Excel_Dashboard.xlsx). Open it in Excel for Windows to use the slicers (the data is stored inside the file's Data Model).
 
 ## Questions the dashboard answers
 | Area | Question | Visual |
